@@ -48,9 +48,13 @@ Edge Hill University, United Kingdom
 🏅 Professional Registrations, Memberships & Certifications:
 
 •	COREN-Registered Electrical Engineer
+
 •	Professional Member, British Computer Society (MBCS)
+
 •	Member, Nigerian Society of Engineers (MNSE)
+
 •	Microsoft Certified: Azure AI Fundamentals (AI-900)
+
 •	BCS Level 5 Azure AI Certification
 
 🤝 Professional & Research Opportunities:
