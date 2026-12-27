@@ -42,6 +42,7 @@ Edge Hill University, United Kingdom
 📜 Education:
 
 •	MSc Data Science and Artificial Intelligence (Distinction) — Edge Hill University, United Kingdom
+
 •	BEng Electrical and Electronic Engineering (Second Class Upper) — Enugu State University of Science and Technology, Nigeria
 
 🏅 Professional Registrations, Memberships & Certifications:
