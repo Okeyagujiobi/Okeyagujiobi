@@ -10,7 +10,8 @@ My interest in artificial intelligence developed from my engineering background 
 
 🎓 Academic Research & MSc Dissertation:
 
-Early Detection of Breast Cancer Using Machine Learning
+Early Detection of Breast Cancer Using Machine Learning:
+
 Edge Hill University, United Kingdom
 •	Research Approach: Machine learning and deep learning for breast cancer detection using mammographic images from the MIAS, INbreast and Mini-DDSM datasets.
 •	Modelling: Medical image preprocessing, feature extraction, convolutional neural networks (CNNs), VGG16 transfer learning, classical machine learning algorithms and ensemble stacking.
@@ -61,4 +62,5 @@ I welcome collaboration with engineers, researchers and academic institutions wo
 •	Location: United Kingdom
 
 •	Availability: Open to opportunities across the UK, Canada and international remote teams
+
 •	LinkedIn: https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/
