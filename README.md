@@ -68,4 +68,5 @@ I welcome collaboration with engineers, researchers and academic institutions wo
 
 •	Availability: Open to opportunities across the UK, Canada and international remote teams
 
-•	LinkedIn: https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/
+• LinkedIn: Okey Vitus Agujiobi
+• GitHub: Okeyagujiobi
