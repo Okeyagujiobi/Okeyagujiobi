@@ -1,6 +1,6 @@
 Okey Vitus Agujiobi, MSc, BEng, MBCS, MNSE
 
-ML/RL Research Engineer [Contractor] | Electrical & Electronic Engineer | Biomedical AI, Medical Imaging & Industrial AI
+ML/RL Research Engineer | Electrical & Electronic Engineer | Biomedical AI, Medical Imaging & Industrial AI
 
 👨‍💻 About Me:
 
@@ -68,6 +68,6 @@ I welcome collaboration with engineers, researchers and academic institutions wo
 
 •	Availability: Open to opportunities across the UK, Canada and international remote teams
 
-• LinkedIn: - [LinkedIn Profile](https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/)
+  [LinkedIn Profile](https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/)
 - [Personal Website](https://okeyagujiobi.github.io/)
 - [GitHub Portfolio](https://github.com/okeyagujiobi)
